@@ -1,4 +1,4 @@
-# TriviBot
+# Welcome to TriviBot!
 
 ## Developers
 Lead: Jacob Isakson
