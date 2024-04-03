@@ -1,7 +1,7 @@
 # TriviBot: Developed by Jacob Isakson
 
 
-<img src="https://github.com/jacobeisakson/ECE4180_AFGo/blob/master/Graphics/app_icon2.PNG" width = 5% height = 5%>
+<img src="https://github.com/jacobeisakson/TriviBot/blob/master/Graphics/app_icon2.PNG" width = 50% height = 50%>
 
 ## How to Use
 Here's how it works, you will create a .json file, name it whatever you want. It should have the following format for questions
