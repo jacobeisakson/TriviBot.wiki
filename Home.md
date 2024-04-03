@@ -1,7 +1,7 @@
 # Welcome to TriviBot!
 
 ## Developers
-Lead: Jacob Isakson
+Jacob Isakson
 
 ## How to Use
 Here's how it works, you will create a .json file, name it whatever you want. It should have the following format for questions
