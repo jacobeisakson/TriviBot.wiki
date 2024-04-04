@@ -26,4 +26,5 @@ There are three possible fields to every question
 1. answer - the correct response to the question (needed)
 2. image_url or video_url - include an image or video with your question (optional)
 3. timer - sets a time limit for that respective question (optional - will default to 30 seconds)
-After entering all questions for this trivia, you are good to go!
+
+After entering all desired questions for this trivia, you are good to go!
