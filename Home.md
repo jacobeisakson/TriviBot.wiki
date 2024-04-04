@@ -22,5 +22,8 @@ Here's how it works, you will create a .json file, name it whatever you want. Be
     }
 }
 ```
-Once you have this file, you can ask questions using slash commands.
+There are three possible fields to every question
+1. answer - the correct response to the question (needed)
+2. image_url or video_url - include an image or video with your question (optional)
+3. timer - sets a time limit for that respective question (optional - will default to 30 seconds)
 
