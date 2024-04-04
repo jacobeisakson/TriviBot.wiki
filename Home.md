@@ -9,7 +9,7 @@ Here's how it works, you will create a .json file, name it whatever you want. Be
 ```diff
 {
     "who dis?": {
-+        "answer": "misato",
+        "answer": "misato",
         "image_url": "https://otakuusamagazine.com/wp-content/uploads/2020/05/misato-NGE-beer3.png",
         "timer": 10
     },
