@@ -1,6 +1,4 @@
-# Welcome to TriviBot!
-
-
+# $${\color{lightgreen}Light \space GreenWelcome to TriviBot!}$$
 
 ## Developers
 Jacob Isakson
