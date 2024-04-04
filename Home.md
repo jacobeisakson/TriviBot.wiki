@@ -3,7 +3,7 @@
 ## Developers
 Jacob Isakson
 
-## How to Use
+## Setting Up the Question Bank
 Here's how it works, you will create a .json file, name it whatever you want. Below is an example:
 ```
 {
