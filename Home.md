@@ -4,7 +4,8 @@
 Jacob Isakson
 
 ## Setting Up the Questions
-Here's how it works, you will create a .json file, name it whatever you want. Below is an example:
+$${\color{lightgreen}Light \space Green}Here's how it works, you will create a .json file, name it whatever you want. Below is an example:$$
+
 ```
 {
     "who dis?": {
