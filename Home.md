@@ -28,3 +28,17 @@ There are three possible fields to every question
 3. timer - sets a time limit for that respective question (optional - will default to 30 seconds)
 
 After entering all desired questions for this trivia, you are good to go!
+
+## Controlling the Bot
+There are many slash commands for TriviBot, but there are only 2 that are essential.
+1. /join_trivia - Registers the user as a trivia participant and will keep track of that user's score
+2. /ask_question - This command will only be available to the host. It takes the index of a question as an input and will send that to all participating user's DMs. 
+
+You can discover what the rest of the commands do through the slash command descriptions.
+
+## Features
+Current Features include:
+- Bonus points for being the only participant to answer correctly (5 points)
+- Bonus points for being the only 3 or less participants to answer correctly (2 points)
+- Scoreboard that displays after every round
+- Image/Video attachment
