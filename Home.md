@@ -6,8 +6,8 @@ Jacob Isakson
 ## How to Use
 Here's how it works, you will create a .json file, name it whatever you want. It should have the following format for questions
 
-`{
-    "who dis?": {
+`{\n
+    "who dis?": {\n
         "answer": "misato",
         "image_url": "https://otakuusamagazine.com/wp-content/uploads/2020/05/misato-NGE-beer3.png",
         "timer": 10
