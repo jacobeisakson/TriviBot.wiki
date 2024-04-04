@@ -7,6 +7,7 @@ Jacob Isakson
 Here's how it works, you will create a .json file, name it whatever you want. It should have the following format for questions
 
 `
+
 {
     "who dis?": {
         "answer": "misato",
@@ -22,6 +23,7 @@ Here's how it works, you will create a .json file, name it whatever you want. It
         "answer":  "IDK"
     }
 }
+
 `
 
 Once you have this file, you can ask questions using slash commands.
