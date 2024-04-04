@@ -6,8 +6,7 @@ Jacob Isakson
 ## How to Use
 Here's how it works, you will create a .json file, name it whatever you want. It should have the following format for questions
 
-`{
-
+`\n{
     "who dis?": {
         "answer": "misato",
         "image_url": "https://otakuusamagazine.com/wp-content/uploads/2020/05/misato-NGE-beer3.png",
@@ -21,8 +20,7 @@ Here's how it works, you will create a .json file, name it whatever you want. It
     "who am I?": {
         "answer":  "IDK"
     }
-}
-`
+}\n`
 
 Once you have this file, you can ask questions using slash commands.
 
